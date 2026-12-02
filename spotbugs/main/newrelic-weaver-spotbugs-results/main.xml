@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<BugCollection version="4.7.3" sequence="0" timestamp="1796076312446" analysisTimestamp="1796076312446" release="">
+<BugCollection version="4.7.3" sequence="0" timestamp="1796193497211" analysisTimestamp="1796193497211" release="">
   <Project projectName="newrelic-weaver (spotbugsMain)">
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-weaver/build/classes/java/main/com/newrelic/weave/WeaveViolationFilter.class</Jar>
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-weaver/build/classes/java/main/com/newrelic/weave/PreparedMatch$1.class</Jar>
@@ -160,7 +160,7 @@
     <SrcDir>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-weaver/src/main/kotlin</SrcDir>
   </Project>
   <Errors errors="0" missingClasses="0"></Errors>
-  <FindBugsSummary timestamp="Mon, 30 Nov 2026 22:05:12 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="30.97" clock_seconds="19.15" peak_mbytes="407.47" alloc_mbytes="910.50" gc_seconds="0.71">
+  <FindBugsSummary timestamp="Wed, 2 Dec 2026 06:38:17 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="26.92" clock_seconds="16.58" peak_mbytes="413.95" alloc_mbytes="910.50" gc_seconds="0.71">
     <FindBugsProfile></FindBugsProfile>
   </FindBugsSummary>
   <ClassFeatures></ClassFeatures>
