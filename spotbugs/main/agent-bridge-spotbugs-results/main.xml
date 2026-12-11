@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<BugCollection version="4.7.3" sequence="0" timestamp="1796860941778" analysisTimestamp="1796860941778" release="">
+<BugCollection version="4.7.3" sequence="0" timestamp="1796955975499" analysisTimestamp="1796955975499" release="">
   <Project projectName="agent-bridge (spotbugsMain)">
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/agent-bridge/build/classes/java/main/com/newrelic/agent/tracers/IgnoreChildSocketCalls.class</Jar>
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/agent-bridge/build/classes/java/main/com/newrelic/agent/tracers/TracerFlags.class</Jar>
@@ -107,7 +107,7 @@
     <SrcDir>/home/runner/work/newrelic-java-agent/newrelic-java-agent/agent-bridge/src/main/java</SrcDir>
   </Project>
   <Errors errors="0" missingClasses="0"></Errors>
-  <FindBugsSummary timestamp="Thu, 10 Dec 2026 00:02:21 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="14.80" clock_seconds="14.41" peak_mbytes="217.14" alloc_mbytes="910.50" gc_seconds="0.61">
+  <FindBugsSummary timestamp="Fri, 11 Dec 2026 02:26:15 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="13.16" clock_seconds="13.16" peak_mbytes="264.05" alloc_mbytes="910.50" gc_seconds="0.46">
     <FindBugsProfile></FindBugsProfile>
   </FindBugsSummary>
   <ClassFeatures></ClassFeatures>
