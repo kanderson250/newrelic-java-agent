@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<BugCollection version="4.7.3" sequence="0" timestamp="1797394229780" analysisTimestamp="1797394229780" release="">
+<BugCollection version="4.7.3" sequence="0" timestamp="1797449030758" analysisTimestamp="1797449030758" release="">
   <Project projectName="newrelic-api (spotbugsMain)">
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-api/build/classes/java/main/com/newrelic/api/agent/TransactionNamePriority.class</Jar>
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-api/build/classes/java/main/com/newrelic/api/agent/MessageProduceParameters$DestinationTypeParameter.class</Jar>
@@ -105,7 +105,7 @@
     <SrcDir>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-api/src/main/java</SrcDir>
   </Project>
   <Errors errors="0" missingClasses="0"></Errors>
-  <FindBugsSummary timestamp="Wed, 16 Dec 2026 04:10:29 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="7.30" clock_seconds="5.33" peak_mbytes="207.71" alloc_mbytes="910.50" gc_seconds="0.23">
+  <FindBugsSummary timestamp="Wed, 16 Dec 2026 19:23:50 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="7.18" clock_seconds="6.21" peak_mbytes="209.83" alloc_mbytes="910.50" gc_seconds="0.39">
     <FindBugsProfile></FindBugsProfile>
   </FindBugsSummary>
   <ClassFeatures></ClassFeatures>

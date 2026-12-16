@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<BugCollection version="4.7.3" sequence="0" timestamp="1797394220999" analysisTimestamp="1797394220999" release="">
+<BugCollection version="4.7.3" sequence="0" timestamp="1797449020682" analysisTimestamp="1797449020682" release="">
   <Project projectName="agent-bridge (spotbugsMain)">
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/agent-bridge/build/classes/java/main/com/newrelic/api/agent/ApplicationNamePriority.class</Jar>
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/agent-bridge/build/classes/java/main/com/newrelic/api/agent/Logs.class</Jar>
@@ -107,7 +107,7 @@
     <SrcDir>/home/runner/work/newrelic-java-agent/newrelic-java-agent/agent-bridge/src/main/java</SrcDir>
   </Project>
   <Errors errors="0" missingClasses="0"></Errors>
-  <FindBugsSummary timestamp="Wed, 16 Dec 2026 04:10:20 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="9.14" clock_seconds="9.53" peak_mbytes="269.57" alloc_mbytes="910.50" gc_seconds="0.41">
+  <FindBugsSummary timestamp="Wed, 16 Dec 2026 19:23:40 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="10.07" clock_seconds="10.39" peak_mbytes="272.94" alloc_mbytes="910.50" gc_seconds="0.36">
     <FindBugsProfile></FindBugsProfile>
   </FindBugsSummary>
   <ClassFeatures></ClassFeatures>
