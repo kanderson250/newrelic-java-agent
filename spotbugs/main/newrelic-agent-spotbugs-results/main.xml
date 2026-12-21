@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<BugCollection version="4.7.3" sequence="0" timestamp="1797779312002" analysisTimestamp="1797779312002" release="">
+<BugCollection version="4.7.3" sequence="0" timestamp="1797878443182" analysisTimestamp="1797878443182" release="">
   <Project projectName="newrelic-agent (spotbugsMain)">
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-agent/build/classes/java/main/com/newrelic/agent/DummyTransaction$DummyLogs.class</Jar>
     <Jar>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-agent/build/classes/java/main/com/newrelic/agent/servlet/ServletUtils.class</Jar>
@@ -1425,7 +1425,7 @@
     <SrcDir>/home/runner/work/newrelic-java-agent/newrelic-java-agent/newrelic-agent/src/main/java</SrcDir>
   </Project>
   <Errors errors="0" missingClasses="0"></Errors>
-  <FindBugsSummary timestamp="Sun, 20 Dec 2026 15:08:32 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="49.86" clock_seconds="27.14" peak_mbytes="598.67" alloc_mbytes="910.50" gc_seconds="1.51">
+  <FindBugsSummary timestamp="Mon, 21 Dec 2026 18:40:43 +0000" total_classes="0" referenced_classes="0" total_bugs="0" total_size="0" num_packages="0" java_version="1.8.0_514" vm_version="25.514-b01" cpu_seconds="63.59" clock_seconds="33.95" peak_mbytes="592.54" alloc_mbytes="910.50" gc_seconds="1.52">
     <FindBugsProfile></FindBugsProfile>
   </FindBugsSummary>
   <ClassFeatures></ClassFeatures>
